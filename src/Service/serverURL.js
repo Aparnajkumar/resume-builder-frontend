@@ -1,0 +1,1 @@
+export const serverURL="https://resume-builder-backend-edes.onrender.com"
